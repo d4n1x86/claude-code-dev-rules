@@ -4,7 +4,7 @@ A global `CLAUDE.md` with general software development rules for [Claude Code](h
 
 The rules are written to be read by the model, but they are plain English: you can also use them as a checklist for your own team.
 
-Current version: **1.0.0** (see the [changelog](CHANGELOG.md)). Licensed under [CC BY 4.0](#license-and-attribution): reuse it freely, but credit the author.
+Current version: **1.1.0** (see the [changelog](CHANGELOG.md)). Licensed under [CC BY 4.0](#license-and-attribution): reuse it freely, but credit the author.
 
 ## Quick start
 
@@ -72,7 +72,7 @@ flowchart TD
 | Documentation | 8-11 | Markdown only, diagrams in Mermaid, everything under one `docs/` folder split by topic. Record decisions. Leave a handoff note after long sessions. |
 | Subagents | 12-19 | Use them when they add real value. Pick the cheapest model that fits. Ask before using Opus or Fable. One branch per subagent that edits files. Respect task order. The main agent checks the report. Stop after two failures. |
 | Git and safety | 20-23 | No push, fetch, pull or force-push without consent. No destructive command without approval. Merges are done by the main agent after approval. No installs or system changes without consent. |
-| Quality | 24-29 | Verify before claiming success. Tests for new logic. Minimal scope. One Definition of Done. Conventional Commits and SemVer. Check dependencies before adding them. |
+| Quality | 24-29 | Verify before claiming success, in proportion: targeted tests while developing, the complete suite once per step (24a). Tests for new logic. Minimal scope. One Definition of Done. Conventional Commits and SemVer. Check dependencies before adding them. |
 | UI/UX process | 30-43 | At least 3 mockups to choose from. Guide non-designers. Document the design system. Define the accessibility level and measure contrast. Realistic content, purposeful motion, platform guidelines, design tokens, evidence-based visual checks, licensed assets, clear microcopy, theme and language decisions up front. |
 | Proportionality | 44-45 | Apply every rule in proportion. Before running a workflow, check that every step is allowed. Never break one safety rule to satisfy another. |
 | Critique, robustness, decisions | 46-49 | An independent design critique of new UI. Edge cases and failure scenarios for non-trivial features. Performance measured, not guessed. ADRs for significant decisions. |
